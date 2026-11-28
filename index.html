@@ -8173,5 +8173,6 @@ function orderQurbani(){
   var m = /^#tab=(dashboard|worship|guide|more|profile)$/.exec(location.hash);
   if (m) { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} var go = function () { try { var b = document.querySelector('#bnav [data-s="' + m[1] + '"]'); goS(m[1], b || undefined); } catch (e) {} }; if (document.readyState === 'complete') go(); else addEventListener('load', function () { go(); setTimeout(go, 600); }); }
 })();</script>
+<script src="offline.js?v=1"></script>
 </body>
 </html>
