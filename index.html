@@ -204,7 +204,7 @@ body::after{content:'';position:fixed;inset:0;background-image:linear-gradient(r
   padding:.6rem 1rem;
 }
 .hdr-l{display:flex;align-items:center;gap:.5rem;}
-.hdr-logo{font-family:var(--df);font-size:1.05rem;letter-spacing:.1em;color:var(--gold);}
+.hdr-logo{font-family:var(--df);font-size:1.12rem;letter-spacing:.03em;color:var(--gold);}
 .hdr-badge{font-family:var(--dm);font-size:11.5px;background:rgba(46,204,113,.09);color:var(--grn);border:1px solid rgba(46,204,113,.2);border-radius:var(--pill);padding:.13rem .4rem;}
 .hdr-r{display:flex;align-items:center;gap:.45rem;}
 .hdr-user{font-family:var(--dm);font-size:13px;color:var(--t2);max-width:72px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
@@ -597,7 +597,7 @@ select.fi{cursor:pointer;}
 
 /* ── RECEIPT / SHARE MODAL ── */
 .receipt-box{background:#FFFFFF;border:1px solid rgba(201,168,76,.2);border-radius:12px;padding:1rem;margin-bottom:.7rem;}
-.receipt-logo{font-family:'Bebas Neue',Impact,sans-serif;font-size:1.3rem;color:#94701F;letter-spacing:.1em;margin-bottom:.2rem;}
+.receipt-logo{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.35rem;font-weight:700;color:#94701F;letter-spacing:.03em;margin-bottom:.2rem;}
 .receipt-line{display:flex;justify-content:space-between;align-items:center;padding:.22rem 0;border-bottom:1px solid rgba(201,168,76,.07);font-size:15.2px;}
 .receipt-line:last-child{border-bottom:none;}
 .receipt-line .rk{color:#5C6B58;}
@@ -1088,11 +1088,11 @@ select.fi{cursor:pointer;}
 </style>
 <script src="https://sdk.minepi.com/pi-sdk.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-<link rel="stylesheet" href="haramain-pro.css?v=12">
+<link rel="stylesheet" href="haramain-pro.css?v=13">
 <link rel="stylesheet" href="haramain-onboarding.css?v=6">
-<link rel="stylesheet" href="haramain-polish.css?v=5">
-<link rel="stylesheet" href="haramain-landing.css?v=2">
-<link rel="stylesheet" href="haramain-fin.css?v=6">
+<link rel="stylesheet" href="haramain-polish.css?v=6">
+<link rel="stylesheet" href="haramain-landing.css?v=3">
+<link rel="stylesheet" href="haramain-fin.css?v=7">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -1109,7 +1109,7 @@ select.fi{cursor:pointer;}
     <img class="ld-photo" src="onboarding/p_kaaba.webp" alt="" fetchpriority="high">
     <div class="ld-shade"></div>
     <div class="ld-top">
-      <div class="ld-brand"><img src="logo.svg" alt=""><span>HARAMAIN</span></div>
+      <div class="ld-brand"><img src="logo.svg" alt=""><span>Haramain</span></div>
       <label class="ld-lang"><span class="sr-only">Language</span>
         <select onchange="setLang(this.value,null)" aria-label="Language">
           <option value="en">English</option><option value="ar">العربية</option><option value="ha">Hausa</option><option value="ur">اردو</option><option value="id">Indonesia</option><option value="tr">Türkçe</option>
@@ -1145,7 +1145,7 @@ select.fi{cursor:pointer;}
   <!-- Ticker -->
   <div class="ticker">
     <div class="ttrack" id="ttrack">
-      <span class="ti">🕋 HARAMAIN · Hajj &amp; Umrah companion</span>
+      <span class="ti">🕋 Haramain · Hajj &amp; Umrah companion</span>
       <span class="ti" id="tick-hijri">🌙 Hijri date loading...</span>
       <span class="ti" id="tick-prayer">🕌 Prayer times loading...</span>
       <span class="ti" id="tick-weather">🌡️ Makkah weather loading...</span>
@@ -1157,7 +1157,7 @@ select.fi{cursor:pointer;}
   <!-- Header -->
   <header id="hdr">
     <div class="hdr-l">
-      <div class="hdr-logo"><img src="logo.svg" alt="" class="hdr-mark">HARAMAIN</div>
+      <div class="hdr-logo"><img src="logo.svg" alt="" class="hdr-mark">Haramain</div>
       
     </div>
     <div class="hdr-r">
@@ -1527,7 +1527,7 @@ select.fi{cursor:pointer;}
           <div class="pid-av">🕋</div>
           <div class="pid-name" id="pid-name">—</div>
           <div class="pid-serial" id="pid-serial">Pilgrim ID #—</div>
-          <div class="pid-uid" id="pid-uid">HARAMAIN · Pilgrim ID</div>
+          <div class="pid-uid" id="pid-uid">Haramain · Pilgrim ID</div>
           <div class="pid-badges"><span class="pbadge pb-main">🕋 Pilgrim</span><span class="pbadge pb-prem" id="pid-prem" style="display:none">⭐ Supporter</span><span class="pbadge pb-lvl" id="pid-lvl">🕋 Pilgrim</span></div>
           <div class="pid-stats">
             <div class="ps"><div class="ps-n" id="pid-pts">0</div><div class="ps-l">Points</div></div>
@@ -1746,7 +1746,7 @@ select.fi{cursor:pointer;}
               <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
             </circle>
             <circle id="tracker-dot-inner" cx="170" cy="110" r="4" fill="#E74C3C"/>
-            <text x="4" y="216" font-size="7" fill="rgba(201,168,76,.4)">HARAMAIN LIVE TRACKER · GPS</text>
+            <text x="4" y="216" font-size="7" fill="rgba(201,168,76,.4)">Haramain Live Tracker · GPS</text>
           </svg>
         </div>
 
@@ -1864,7 +1864,7 @@ select.fi{cursor:pointer;}
           🗺️ Map: https://maps.google.com?q=[lat],[lng]<br>
           🕐 Time: [timestamp]<br>
           🏥 Blood: [blood type] | Conditions: [conditions]<br>
-          📱 HARAMAIN Emergency System
+          📱 Haramain Emergency System
         </div>
       </div>
     </section>
@@ -2593,7 +2593,7 @@ select.fi{cursor:pointer;}
         </div>
       </div>
       <div style="text-align:center;padding:1rem 0 .5rem">
-        <div style="font-family:var(--serif);font-size:1.1rem;color:var(--gold2);letter-spacing:.12em">HARAMAIN</div>
+        <div style="font-family:var(--serif);font-size:1.1rem;color:var(--gold2);letter-spacing:.04em">Haramain</div>
         <div style="font-size:11.5px;color:var(--gold);letter-spacing:.1em;margin:.15rem 0">haramain.pi</div>
         <div style="font-size:11.5px;color:var(--t4)">© 2026 Haramain · haramain.pi</div>
       </div>
@@ -3333,7 +3333,7 @@ function renderPilgrimId(){
   var u=user?user.username:'Pilgrim'; var lv=getLevel();
   ['pid-name'].forEach(function(id){var e=document.getElementById(id);if(e)e.textContent=u;});
   var ps=document.getElementById('pid-serial');if(ps)ps.textContent='Pilgrim ID #'+mySerial;
-  var pu=document.getElementById('pid-uid');if(pu)pu.textContent='HARAMAIN · Pilgrim ID';
+  var pu=document.getElementById('pid-uid');if(pu)pu.textContent='Haramain · Pilgrim ID';
   var pl=document.getElementById('pid-lvl');if(pl)pl.textContent=lv.i+' '+lv.n;
   var pp=document.getElementById('pid-prem');if(pp)pp.style.display=localStorage.getItem(K+'prem')==='1'?'inline-block':'none';
   var fpt=document.getElementById('pid-pts');if(fpt)fpt.textContent=pts;
@@ -3345,8 +3345,8 @@ function renderPilgrimId(){
   if(canvas&&typeof QRCode!=='undefined'){QRCode.toCanvas(canvas,qrData,{width:155,margin:1,color:{dark:'#FFFFFF',light:'#FFFFFF'}},function(){});}
 }
 function sharePilgrimId(){
-  var text='🕋 I am Pilgrim #'+mySerial+' on HARAMAIN — Pi Network\nID: '+myPilgrimId+'\nLevel: '+getLevel().i+' '+getLevel().n+'\nJoin: '+location.origin;
-  if(navigator.share){navigator.share({title:'HARAMAIN Pilgrim ID',text:text}).catch(function(){copyClip(text);});}
+  var text='🕋 I am Pilgrim #'+mySerial+' on Haramain — Pi Network\nID: '+myPilgrimId+'\nLevel: '+getLevel().i+' '+getLevel().n+'\nJoin: '+location.origin;
+  if(navigator.share){navigator.share({title:'Haramain Pilgrim ID',text:text}).catch(function(){copyClip(text);});}
   else copyClip(text);
 }
 function copyClip(text){
@@ -4392,7 +4392,7 @@ function genLostQR(){
   el.innerHTML='<div class="qr-box" style="margin-top:.6rem">'+
     '<div class="qr-sub">Scan → '+(lostData.name||'Pilgrim')+' · Hotel: '+(lostData.hotel||'--')+' · Tent: '+(lostData.tent||'--')+'</div>'+
     '<div class="qr-wrap"><canvas id="lost-qr"></canvas></div>'+
-    '<div class="qr-id">HARAMAIN RECOVERY QR · '+myPilgrimId+'</div>'+
+    '<div class="qr-id">Haramain Recovery QR · '+myPilgrimId+'</div>'+
   '</div>';
   if(typeof QRCode!=='undefined'){
     QRCode.toCanvas(document.getElementById('lost-qr'),qrData,{width:155,margin:1,color:{dark:'#FFFFFF',light:'#FFFFFF'}},function(){});
@@ -4478,7 +4478,7 @@ function generateReceipt(txData) {
 
   el.innerHTML =
     '<div class="receipt-box">' +
-      '<div class="receipt-logo">🕋 HARAMAIN</div>' +
+      '<div class="receipt-logo">🕋 Haramain</div>' +
       '<div style="font-family:var(--dm);font-size:11.5px;color:var(--t3);margin-bottom:.7rem">Pi payment receipt</div>' +
       '<div class="receipt-line"><span class="rk">Receipt ID</span><span class="rv">' + receiptId + '</span></div>' +
       '<div class="receipt-line"><span class="rk">Amount</span><span class="rv" style="color:var(--gold);font-size:15.5px;font-weight:700">' + (txData.amount||'') + 'π</span></div>' +
@@ -4510,7 +4510,7 @@ function generateReceipt(txData) {
 }
 
 function getReceiptText(rid, amt, memo, txid) {
-  return '🕋 HARAMAIN · Payment Receipt\n' +
+  return '🕋 Haramain · Payment Receipt\n' +
     '━━━━━━━━━━━━━━━━━━━\n' +
     'Receipt ID: ' + rid + '\n' +
     'Amount: ' + amt + 'π\n' +
@@ -4529,7 +4529,7 @@ function shareReceiptWhatsApp(rid, amt, memo, txid) {
 }
 
 function shareReceiptEmail(rid, amt, memo, txid) {
-  var subject = encodeURIComponent('HARAMAIN Payment Receipt — ' + amt + 'π');
+  var subject = encodeURIComponent('Haramain Payment Receipt — ' + amt + 'π');
   var body = encodeURIComponent(getReceiptText(rid, amt, memo, txid));
   window.open('mailto:?subject=' + subject + '&body=' + body);
 }
@@ -4537,7 +4537,7 @@ function shareReceiptEmail(rid, amt, memo, txid) {
 function shareReceiptNative(rid, amt, memo) {
   if (navigator.share) {
     navigator.share({
-      title: 'HARAMAIN Payment Receipt',
+      title: 'Haramain Payment Receipt',
       text: getReceiptText(rid, amt, memo, ''),
     }).catch(function(){});
   } else {
@@ -4713,7 +4713,7 @@ function buildMapSVG(trail, lat, lng) {
     '</circle>'+
     '<circle cx="'+cx+'" cy="'+cy+'" r="4" fill="#E74C3C"/>'+
     '<text x="'+cx+'" y="'+(+cy-10)+'" text-anchor="middle" font-size="12">📍</text>'+
-    '<text x="8" y="'+(H-6)+'" font-size="8" fill="rgba(201,168,76,.5)">HARAMAIN TRACKER</text>'+
+    '<text x="8" y="'+(H-6)+'" font-size="8" fill="rgba(201,168,76,.5)">Haramain Tracker</text>'+
   '</svg>';
 }
 
@@ -4842,7 +4842,7 @@ function shareTrackerSMS() {
 function shareTrackerNative() {
   if (!window._trackerShareText) { toast('Start tracking first'); return; }
   if (navigator.share) {
-    navigator.share({ title: 'HARAMAIN Pilgrim Location', text: window._trackerShareText }).catch(function(){});
+    navigator.share({ title: 'Haramain Pilgrim Location', text: window._trackerShareText }).catch(function(){});
   } else { copyTrackerLink(); }
 }
 
@@ -4908,7 +4908,7 @@ function renderTx() {
 }
 
 function shareTxWhatsApp(txText) {
-  var text = '🕋 HARAMAIN Payment\n' + txText + '\nharamain.pi';
+  var text = '🕋 Haramain Payment\n' + txText + '\nharamain.pi';
   window.open('https://wa.me/?text=' + encodeURIComponent(text));
 }
 
@@ -5344,7 +5344,7 @@ function checkFirstVisit() {
   if (localStorage.getItem(K+'visited')) return;
   localStorage.setItem(K+'visited', '1');
   setTimeout(function() {
-    addNotif('🕋', 'Welcome to HARAMAIN!', 'Start by exploring: Dashboard for prayer times → Worship for ritual tools → Guide for step-by-step Hajj guidance → Ask for questions.', 'now');
+    addNotif('🕋', 'Welcome to Haramain!', 'Start by exploring: Dashboard for prayer times → Worship for ritual tools → Guide for step-by-step Hajj guidance → Ask for questions.', 'now');
     addNotif('⭐', 'Every tool is free', 'If Haramain helps you, you can support it with a 1π Supporter Pass in Profile.', 'now');
   }, 2000);
 }
@@ -5430,7 +5430,7 @@ function goS(id, btn) {
 /* ── UPGRADE 18: SHARE PROFILE ── */
 function shareProfile() {
   var lv = getLevel();
-  var text = '🕋 HARAMAIN Pilgrim Profile\n' +
+  var text = '🕋 Haramain Pilgrim Profile\n' +
     '👤 @' + (user ? user.username : 'Pilgrim') + '\n' +
     '🆔 ' + myPilgrimId + '\n' +
     '🏅 Level: ' + lv.i + ' ' + lv.n + '\n' +
@@ -5440,7 +5440,7 @@ function shareProfile() {
     '🔥 Streak: ' + streak + ' days\n\n' +
     'haramain.pi';
   if (navigator.share) {
-    navigator.share({ title: 'HARAMAIN Pilgrim Profile', text: text }).catch(function(){});
+    navigator.share({ title: 'Haramain Pilgrim Profile', text: text }).catch(function(){});
   } else if (navigator.clipboard) {
     navigator.clipboard.writeText(text).then(function(){ toast('📋 Profile copied!'); });
   }
@@ -5643,7 +5643,7 @@ function updateEmerMessage() {
     '📍 GPS: ' + (emerLat || '--') + ', ' + (emerLng || '--') + '<br>' +
     '🗺️ Map: ' + mapsUrl + '<br>' +
     '🕐 Time: ' + new Date().toLocaleTimeString() + '<br>' +
-    '📱 HARAMAIN Emergency System';
+    '📱 Haramain Emergency System';
 }
 
 function callEmergency(num) {
@@ -5792,7 +5792,7 @@ function openHealthEdit() {
 
 function showMedQR() {
   var p = healthProfile;
-  var qrData = 'HARAMAIN MEDICAL PASSPORT\n' +
+  var qrData = 'Haramain Medical Passport\n' +
     'Name: @' + (user ? user.username : 'Pilgrim') + '\n' +
     'Blood: ' + p.blood + '\n' +
     'Age: ' + p.age + '\n' +
@@ -6152,7 +6152,7 @@ function loadTrack(idx) {
   var arabicEl = document.getElementById('audio-arabic');
   var transEl = document.getElementById('audio-transliteration');
   if (titleEl) titleEl.textContent = track.name;
-  if (artistEl) artistEl.textContent = 'HARAMAIN · Arabic + Transliteration';
+  if (artistEl) artistEl.textContent = 'Haramain · Arabic + Transliteration';
   if (arabicEl) arabicEl.textContent = track.arabic;
   if (transEl) transEl.textContent = track.trans;
   // Simulate progress reset
@@ -6268,7 +6268,7 @@ var HAJJ_CHECKLIST = {
   'Day 10 — Eid (10 Dhul Hijjah)': [
     { id: 'fajr-muzdalifah', title: 'Pray Fajr at Muzdalifah', desc: 'Early Fajr · Make dua at Mashar al-Haram', mandatory: true },
     { id: 'jamarat-aqaba', title: 'Stone the large Jamarat', desc: '7 pebbles · Say Allahu Akbar with each · After sunrise', mandatory: true },
-    { id: 'qurbani', title: 'Animal sacrifice (Qurbani)', desc: 'Slaughter an animal or arrange via HARAMAIN Qurbani', mandatory: true },
+    { id: 'qurbani', title: 'Animal sacrifice (Qurbani)', desc: 'Slaughter an animal or buy an official Adahi voucher', mandatory: true },
     { id: 'shave-hair', title: 'Shave or cut hair', desc: 'Men: shave head or shorten · Women: cut fingertip length', mandatory: true },
     { id: 'tawaf-ifadah', title: 'Perform Tawaf al-Ifadah', desc: '7 rounds · Main pillar of Hajj', mandatory: true },
     { id: 'sa-i-hajj', title: 'Perform Sa\'i', desc: 'If not done after Umrah Tawaf', mandatory: false },
@@ -6376,7 +6376,7 @@ var HAJJ_ITINERARY = [
   { day: 'Day 10 · EID al-Adha', date: 'June 19, 2026', color: '#F5B041', events: [
     { time: 'Before Sunrise', title: 'Fajr at Muzdalifah', desc: 'Early prayer · Dua at Mashar al-Haram', zone: 'Muzdalifah' },
     { time: 'After Sunrise', title: 'Stone Large Jamarat', desc: '7 pebbles · Allahu Akbar each · Stop Talbiyah', zone: 'Jamarat' },
-    { time: 'Morning', title: 'Qurbani Sacrifice', desc: 'Animal sacrifice or arrange via HARAMAIN', zone: 'Mina' },
+    { time: 'Morning', title: 'Qurbani Sacrifice', desc: 'Animal sacrifice or an official Adahi voucher', zone: 'Mina' },
     { time: 'Morning', title: 'Shave / Cut Hair', desc: 'Partial Ihram release · Most restrictions lifted', zone: 'Mina' },
     { time: 'Afternoon', title: 'Tawaf al-Ifadah', desc: '7 rounds · PILLAR OF HAJJ · Must do today', zone: 'Makkah' },
     { time: 'Evening', title: "Sa'i if needed", desc: "7 laps Safa-Marwa · Full Ihram release", zone: 'Makkah' },
@@ -6432,7 +6432,7 @@ function toggleItinDay(di) {
 }
 
 function exportItinerary() {
-  var text = '🕋 HARAMAIN — My Hajj Itinerary\n\n';
+  var text = '🕋 Haramain — My Hajj Itinerary\n\n';
   HAJJ_ITINERARY.forEach(function(day) {
     text += '═══ ' + day.day + ' (' + day.date + ') ═══\n';
     day.events.forEach(function(ev) {
@@ -6878,7 +6878,7 @@ function shareRefWhatsApp() {
 
 function shareRefNative() {
   var msg = buildRefMessage();
-  if (navigator.share) navigator.share({ title:'HARAMAIN', text:msg }).catch(function(){});
+  if (navigator.share) navigator.share({ title:'Haramain', text:msg }).catch(function(){});
   else copyRefLink();
 }
 
@@ -6888,11 +6888,11 @@ function shareRefSMS() {
 
 function shareRefEmail() {
   var msg = buildRefMessage();
-  window.open('mailto:?subject=HARAMAIN Pilgrimage App&body=' + encodeURIComponent(msg));
+  window.open('mailto:?subject=Haramain Hajj and Umrah App&body=' + encodeURIComponent(msg));
 }
 
 function shareRefTelegram() {
-  window.open('https://t.me/share/url?url=' + encodeURIComponent(getRefLink()) + '&text=' + encodeURIComponent('🕋 Join HARAMAIN — The Web3 Pilgrimage Platform on Pi Network!'));
+  window.open('https://t.me/share/url?url=' + encodeURIComponent(getRefLink()) + '&text=' + encodeURIComponent('🕋 Join Haramain, the Hajj and Umrah companion on Pi Network'));
 }
 
 function copyRefLink() {
@@ -6905,7 +6905,7 @@ function copyRefLink() {
 function buildRefMessage() {
   var tier = getCommissionTier(resellerData.refs);
   return '🕋 Assalamu Alaikum!\n\n' +
-    'Join HARAMAIN — The World\'s First Web3 Pilgrimage Platform on Pi Network!\n\n' +
+    'Join Haramain, the Hajj and Umrah companion on Pi Network.\n\n' +
     '✅ Prayer times · Qibla · Full Hajj Guide\n' +
     '🤖 AI Pilgrim Assistant (Claude AI)\n' +
     '📍 Live Family Tracker · Emergency SOS\n' +
@@ -6922,8 +6922,8 @@ function renderPromoMessages() {
   if (!el) return;
   var promos = [
     { title:'🕋 General Invite', msg: buildRefMessage() },
-    { title:'💊 Health & Safety', msg:'🏥 Going for Hajj? HARAMAIN has Health Passport, Emergency SOS (Saudi 911/997), Heat Safety alerts, and Live Family Tracker.\n\nStay safe:\n' + getRefLink() },
-    { title:'💸 Pi Payments', msg:'💸 Pay Zakat & Sadaqah in Pi on HARAMAIN!\n\nAlso: Pilgrim Pass (1π), Qurbani orders, and full Hajj guide.\n\n' + getRefLink() },
+    { title:'💊 Health & Safety', msg:'🏥 Going for Hajj? Haramain has Health Passport, Emergency SOS (Saudi 911/997), Heat Safety alerts, and Live Family Tracker.\n\nStay safe:\n' + getRefLink() },
+    { title:'💸 Pi Payments', msg:'💸 Pay Zakat & Sadaqah in Pi on Haramain.\n\nAlso: Pilgrim Pass (1π), Qurbani orders, and full Hajj guide.\n\n' + getRefLink() },
   ];
   el.innerHTML = promos.map(function(p) {
     return '<div class="mail-template" onclick="copyPromo(this)" data-msg="' + p.msg.replace(/"/g,"'") + '">' +
@@ -6984,7 +6984,7 @@ function shareTrackerWhatsApp() {
 
 function buildTrackerMsg() {
   var zone = detectZone ? detectZone(parseFloat(trackerLat), parseFloat(trackerLng)) : null;
-  return '📍 My Hajj Location — HARAMAIN\n' +
+  return '📍 My Hajj Location — Haramain\n' +
     '👤 @' + (user ? user.username : 'Pilgrim') + '\n' +
     '📍 Zone: ' + (zone ? zone.name : 'Unknown') + '\n' +
     '🗺️ Map: https://maps.google.com?q=' + trackerLat + ',' + trackerLng + '\n' +
@@ -7369,7 +7369,7 @@ function _shr5(){
   var m=document.getElementById('rcpt5');if(!m||!m._d)return;
   var d=m._d;
   var nl=String.fromCharCode(10);
-  var txt='HARAMAIN Receipt'+nl+d.id+nl+d.text+nl+d.date+nl+'haramain.pi';
+  var txt='Haramain Receipt'+nl+d.id+nl+d.text+nl+d.date+nl+'haramain.pi';
   if(navigator.share){navigator.share({title:'Receipt',text:txt});}
   else{if(typeof copyClip==='function')copyClip(txt);if(typeof toast==='function')toast('Copied!');}
 }
@@ -7553,7 +7553,7 @@ document.addEventListener('DOMContentLoaded',function(){
 
 /* Logout with confirmation */
 function showLogout() {
-  if (!confirm('Logout of HARAMAIN?\n\nYour transaction history and data will be kept.')) return;
+  if (!confirm('Log out of Haramain?\n\nYour transaction history and data will be kept.')) return;
   logout();
 }
 
@@ -7571,7 +7571,7 @@ function showReceipt(txt) {
   modal.innerHTML =
     '<div id="rcpt-card" style="background:linear-gradient(160deg,#FFFFFF,#FFFFFF);border:1px solid rgba(201,168,76,.35);border-radius:20px;padding:1.4rem 1.3rem;width:100%;max-width:290px;">' +
       '<div style="text-align:center;border-bottom:1px solid rgba(201,168,76,.15);padding-bottom:.7rem;margin-bottom:.7rem;">' +
-        '<div style="font-family:\'Cormorant Garamond\',serif;font-size:1.15rem;font-weight:700;color:#94701F;letter-spacing:.12em">HARAMAIN</div>' +
+        '<div style="font-family:\'Cormorant Garamond\',serif;font-size:1.15rem;font-weight:700;color:#94701F;letter-spacing:.04em">Haramain</div>' +
         '<div style="font-size:11.5px;color:#94701F;letter-spacing:.14em;margin-top:.1rem">haramain.pi</div>' +
       '</div>' +
       '<div style="text-align:center;margin-bottom:.65rem;">' +
@@ -7587,7 +7587,7 @@ function showReceipt(txt) {
           '<span>\u2705</span><span>Completed</span>' +
         '</div>' +
       '</div>' +
-      '<div style="text-align:center;font-size:11.5px;color:rgba(201,168,76,.35);margin-bottom:.65rem;">haramain.pi \u00B7 \u00A9 2026 HARAMAIN</div>' +
+      '<div style="text-align:center;font-size:11.5px;color:rgba(201,168,76,.35);margin-bottom:.65rem;">haramain.pi \u00B7 \u00A9 2026 Haramain</div>' +
       '<div style="display:flex;gap:.35rem;">' +
         '<button class="btn btn-gold btn-sm" style="flex:1" onclick="downloadReceipt()">\uD83D\uDCE5 Download</button>' +
         '<button class="btn btn-ghost btn-sm" style="flex:1" onclick="shareReceiptNow()">\uD83D\uDCE4 Share</button>' +
@@ -7615,7 +7615,7 @@ function downloadReceipt() {
     html2canvas(card, { backgroundColor:'#FFFFFF', scale:2.5, useCORS:true, logging:false })
       .then(function(canvas) {
         var a = document.createElement('a');
-        a.download = 'HARAMAIN-Receipt-'+Date.now()+'.png';
+        a.download = 'Haramain-Receipt-'+Date.now()+'.png';
         a.href = canvas.toDataURL('image/png', 1.0);
         document.body.appendChild(a); a.click(); document.body.removeChild(a);
         if (typeof toast==='function') toast('\u2705 Receipt downloaded!');
@@ -7627,7 +7627,7 @@ function _rcptCopy() {
   var m = document.getElementById('rcpt-modal');
   if (!m||!m._d) return;
   var d = m._d;
-  var t = 'HARAMAIN Receipt\n'+d.id+'\n'+d.text+'\n'+d.date+'\n'+d.user+'\nharamain.pi';
+  var t = 'Haramain Receipt\n'+d.id+'\n'+d.text+'\n'+d.date+'\n'+d.user+'\nharamain.pi';
   if (typeof copyClip==='function') copyClip(t);
   if (typeof toast==='function') toast('Receipt copied to clipboard');
 }
@@ -7636,8 +7636,8 @@ function shareReceiptNow() {
   var m = document.getElementById('rcpt-modal');
   if (!m||!m._d) return;
   var d = m._d;
-  var t = 'HARAMAIN Receipt\n\nID: '+d.id+'\n'+d.text+'\nDate: '+d.date+'\nUser: '+d.user+'\n\nharamain.pi';
-  if (navigator.share) navigator.share({ title:'HARAMAIN Receipt', text:t });
+  var t = 'Haramain Receipt\n\nID: '+d.id+'\n'+d.text+'\nDate: '+d.date+'\nUser: '+d.user+'\n\nharamain.pi';
+  if (navigator.share) navigator.share({ title:'Haramain Receipt', text:t });
   else { if (typeof copyClip==='function') copyClip(t); if (typeof toast==='function') toast('Copied!'); }
 }
 
@@ -8030,11 +8030,11 @@ document.addEventListener('DOMContentLoaded',function(){
 <div class="modal-overlay" id="modal-about" onclick="if(event.target===this)closeModal('modal-about')">
   <div class="modal-box">
     <div class="modal-hdr">
-      <div class="modal-title">🕋 About HARAMAIN</div>
+      <div class="modal-title">🕋 About Haramain</div>
       <button class="modal-close" onclick="closeModal('modal-about')">✕</button>
     </div>
     <div class="modal-body">
-      <div style="text-align:center;margin-bottom:.8rem"><div style="font-size:2.4rem">🕋</div><div style="font-size:1.3rem;font-weight:800;color:var(--grn);letter-spacing:.08em">HARAMAIN</div><div style="font-size:13px;color:var(--t3)">haramain.pi · Hajj &amp; Umrah companion</div></div>
+      <div style="text-align:center;margin-bottom:.8rem"><div style="font-size:2.4rem">🕋</div><div style="font-size:1.3rem;font-weight:800;color:var(--grn);letter-spacing:.02em">Haramain</div><div style="font-size:13px;color:var(--t3)">haramain.pi · Hajj &amp; Umrah companion</div></div>
       <p>Haramain helps pilgrims prepare for and perform Hajj and Umrah: prayer times for Makkah, step-by-step rituals, duas, Qibla, a checklist, health and emergency tools, and a place to ask questions.</p>
       <p>Contact: <a href="mailto:support.haramain@gmail.com" style="color:var(--grn);font-weight:700">support.haramain@gmail.com</a></p>
     </div>
@@ -8105,15 +8105,15 @@ function orderQurbani(){
 <script src="haramain-live.js?v=2"></script>
 <script src="haramain-adhkar.js?v=1"></script>
 <script src="haramain-receipt.js?v=3"></script>
-<script src="haramain-wallet.js?v=20"></script>
+<script src="haramain-wallet.js?v=21"></script>
 <script src="haramain-transfer.js?v=11"></script>
 <script src="haramain-notify.js?v=2"></script>
 <script src="haramain-fin.js?v=5"></script>
-<script src="haramain-home.js?v=6"></script>
+<script src="haramain-home.js?v=7"></script>
 <script src="haramain-nav.js?v=5"></script>
 <script src="haramain-habit.js?v=3"></script>
 <script src="haramain-onboarding.js?v=13"></script>
-<script src="haramain-i18n.js?v=9"></script>
+<script src="haramain-i18n.js?v=10"></script>
 
 
 

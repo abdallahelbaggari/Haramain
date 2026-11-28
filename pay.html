@@ -58,7 +58,7 @@ h2{font-size:15px;margin:22px 4px 10px}
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><img src="icons/icon-192.png" alt=""><div><b>HARAMAIN</b><small>Haramain Pay · haramain.pi</small></div><span class="net" id="net">Pi Mainnet</span></div>
+  <div class="top"><img src="icons/icon-192.png" alt=""><div><b>Haramain</b><small>Haramain Pay · haramain.pi</small></div><span class="net" id="net">Pi Mainnet</span></div>
   <div id="app"><div class="bad">Loading payment request…</div></div>
   <div class="foot">Haramain never holds your Pi · <a href="/privacy-policy">Privacy</a> · <a href="/terms-of-service">Terms</a> · <a href="/">Open Haramain</a></div>
 </div>
@@ -182,7 +182,7 @@ h2{font-size:15px;margin:22px 4px 10px}
       var url = cv.toDataURL('image/png'), fn = 'Haramain-receipt-' + tx.hash.slice(0, 8) + '.png';
       $('rimg').innerHTML = '<img alt="Receipt" src="' + url + '">';
       $('rd').onclick = function () { cv.toBlob(function (b) { HMFiles.save(b, fn.replace(/\.png$/, '.jpg'), 'image/jpeg', 'receipt'); }, 'image/jpeg', 0.92); };
-      $('rs').onclick = function () { HMReceipt.share(cv, fn, 'HARAMAIN · Verified payment\n' + rec.amount + ' π for ' + (inv.i || 'payment') + '\nReference ' + inv.r + '\nTransaction ' + tx.hash + '\nharamain.pi'); };
+      $('rs').onclick = function () { HMReceipt.share(cv, fn, 'Haramain · Verified payment\n' + rec.amount + ' π for ' + (inv.i || 'payment') + '\nReference ' + inv.r + '\nTransaction ' + tx.hash + '\nharamain.pi'); };
     });
   }
   draw();

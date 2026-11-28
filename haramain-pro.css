@@ -30,7 +30,7 @@ html,body{background:#F6F4EE}
 .card,.ibox,.ic,.tc,.uc,.hub-item,.qa-btn,.lc,.tile{box-shadow:var(--sh)}
 .scr-hdr-title,.scr-top-title{letter-spacing:-.01em !important}
 #hdr{background:#fff !important;border-bottom:1px solid var(--bd) !important;box-shadow:0 1px 0 rgba(19,38,30,.04)}
-.hdr-logo{color:var(--grn) !important;letter-spacing:.08em}
+.hdr-logo{color:var(--grn) !important;letter-spacing:.01em}
 #bnav{background:#fff !important;border-top:1px solid var(--bd) !important;box-shadow:0 -4px 18px rgba(19,38,30,.06)}
 .bni{color:var(--t3)}
 .bni.on,.bni.on .bni-l{color:var(--grn) !important}

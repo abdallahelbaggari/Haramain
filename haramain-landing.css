@@ -7,7 +7,7 @@
 .ld-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,22,16,.55) 0%,rgba(4,22,16,.08) 26%,rgba(4,22,16,.5) 52%,rgba(4,22,16,.94) 100%)}
 .ld-top,.ld-head{position:relative;z-index:1}
 .ld-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.ld-brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.24em;font-size:15px}
+.ld-brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.03em;font-size:20px}
 .ld-brand img{width:40px;height:40px;border-radius:12px;box-shadow:0 0 0 1px rgba(230,189,92,.55),0 6px 18px rgba(0,0,0,.35)}
 .ld-lang select{appearance:none;-webkit-appearance:none;background:rgba(255,255,255,.16) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23fff' stroke-width='1.6' fill='none'/%3E%3C/svg%3E") no-repeat right 10px center;border:1px solid rgba(255,255,255,.28);color:#fff;border-radius:999px;padding:7px 28px 7px 12px;font:inherit;font-size:13px;font-weight:700;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 .ld-lang option{color:#13261E}

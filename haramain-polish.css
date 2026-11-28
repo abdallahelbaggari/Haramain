@@ -9,7 +9,7 @@ html body::before{background:radial-gradient(ellipse 80% 40% at 50% 0%,rgba(14,1
 /* ── top chrome: one clean header, greeting only on Home ── */
 html body .ticker,html body .info-bar{display:none!important}
 html body #hdr{background:rgba(255,255,255,.94);border-bottom:1px solid var(--hm-line);padding:.62rem 1rem;box-shadow:0 6px 18px -16px rgba(19,38,30,.35)}
-html body .hdr-logo{font-weight:800;letter-spacing:.22em;color:var(--hm-deep);font-size:16px;display:flex;align-items:center;gap:9px}
+html body .hdr-logo{font-weight:800;letter-spacing:.01em;color:var(--hm-deep);font-size:21px;display:flex;align-items:center;gap:9px}
 html body .hdr-user{font-weight:700;color:var(--hm-deep);max-width:96px}
 html body .hdr-lang{border-radius:10px;border:1px solid var(--hm-line);background:#fff;padding:4px 6px;font-weight:700;color:var(--hm-deep)}
 html body .bell{width:34px;height:34px;border-radius:50%;background:#fff;border:1px solid var(--hm-line);display:flex;align-items:center;justify-content:center;font-size:15px}

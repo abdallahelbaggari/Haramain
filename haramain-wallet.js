@@ -74,7 +74,7 @@
   function verifyUrl(r) { return r && /^[a-f0-9]{64}$/i.test(r.txid || '') ? location.origin + '/receipt.html#tx=' + r.txid.toLowerCase() + '&net=' + (/Testnet/.test(r.net || '') ? 'test' : 'main') : ''; }
   window.hmReceipt = function (i) {
     var r = get('rcpts', [])[i]; if (!r || !window.HMReceipt) return;
-    var text = 'HARAMAIN · ' + (r.send ? 'Transfer receipt' : r.kind === 'p2p' ? 'Verified payment' : 'Payment receipt') + '\n' + r.amount + ' π · ' + (r.narr || TYPES[r.kind] || r.item || r.memo || 'Pi payment') + '\nDate: ' + new Date(r.ts).toLocaleString() + '\nTransaction ID: ' + (r.txid || '—') + '\nharamain.pi';
+    var text = 'Haramain · ' + (r.send ? 'Transfer receipt' : r.kind === 'p2p' ? 'Verified payment' : 'Payment receipt') + '\n' + r.amount + ' π · ' + (r.narr || TYPES[r.kind] || r.item || r.memo || 'Pi payment') + '\nDate: ' + new Date(r.ts).toLocaleString() + '\nTransaction ID: ' + (r.txid || '—') + '\nharamain.pi';
     var sp = spec(r); sp.verify = verifyUrl(r); if (sp.verify) text += '\nVerify: ' + sp.verify;
     HMReceipt.sheet(sp, 'Haramain-receipt-' + (r.txid ? r.txid.slice(0, 8) : r.ts) + '.png', text);
   };

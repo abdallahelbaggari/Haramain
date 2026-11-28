@@ -44,7 +44,7 @@
   window.hmMyQr = function () {
     if (!uname()) { say('Sign in with Pi to get your payment QR'); try { piLogin(); } catch (e) {} return; }
     var name = get('bizName', '') || get('fullname', '') || '@' + uname(), url = location.origin + '/#send=' + enc({ u: uname(), a: 0, x: 'Payment to ' + name.slice(0, 50) });
-    var w = sheet('▦ My Pi QR', '<div class="hm-qr"><div class="hm-qr-k">HARAMAIN · PAY WITH PI</div><canvas id="myqr"></canvas><b>' + esc(name) + '</b><span>' + (name === '@' + uname() ? 'Scan to pay' : '@' + esc(uname()) + ' · Scan to pay') + '</span></div>' +
+    var w = sheet('▦ My Pi QR', '<div class="hm-qr"><div class="hm-qr-k">Haramain · Pay with Pi</div><canvas id="myqr"></canvas><b>' + esc(name) + '</b><span>' + (name === '@' + uname() ? 'Scan to pay' : '@' + esc(uname()) + ' · Scan to pay') + '</span></div>' +
       '<div class="wf-two"><button type="button" class="wf-cta" id="qr-save">⬇️ Save QR</button><button type="button" class="wf-cta wf-cta2" id="qr-share">📤 Share link</button></div>', 'hm-myqr');
     var cv = $('myqr');
     try { HMQR.toCanvas(cv, url, { width: 260, margin: 1, color: { dark: '#07462F', light: '#FFFFFF' } }); } catch (e) {}
@@ -54,7 +54,7 @@
       var g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#0E7A52'); g.addColorStop(1, '#07462F'); x.fillStyle = g; x.fillRect(0, 0, W, H);
       var big = document.createElement('canvas'); try { HMQR.toCanvas(big, url, { width: 560, margin: 2, color: { dark: '#07462F', light: '#FFFFFF' } }); } catch (e) {}
       x.fillStyle = '#fff'; x.fillRect(150, 300, 600, 600); x.imageSmoothingEnabled = false; x.drawImage(big, 170, 320, 560, 560);
-      x.textAlign = 'center'; x.fillStyle = '#E6BD5C'; x.font = '800 44px DM Sans, sans-serif'; x.fillText('HARAMAIN', W / 2, 130);
+      x.textAlign = 'center'; x.fillStyle = '#E6BD5C'; x.font = '800 44px DM Sans, sans-serif'; x.fillText('Haramain', W / 2, 130);
       x.fillStyle = '#fff'; x.font = '800 56px DM Sans, sans-serif'; x.fillText('Pay with Pi', W / 2, 220);
       x.font = '800 46px DM Sans, sans-serif'; x.fillText(name.slice(0, 28), W / 2, 990); x.font = '600 34px DM Sans, sans-serif'; x.fillStyle = 'rgba(255,255,255,.85)'; x.fillText(name === '@' + uname() ? 'Scan to pay' : '@' + uname() + ' · scan to pay', W / 2, 1050);
       x.font = '500 26px DM Sans, sans-serif'; x.fillText('Secure payments on Pi Network', W / 2, 1130);

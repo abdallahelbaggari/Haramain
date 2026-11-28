@@ -185,7 +185,7 @@ html.hm-hide-amt .hm-amt,html.hm-hide-amt #wf-price .wf-p-v,html.hm-hide-amt #wf
 #bnav .bni-c .bni-i{animation:hmGlow 2.8s ease-in-out infinite;transition:transform .18s cubic-bezier(.2,.9,.3,1.4)}
 #bnav .bni-c:active .bni-i{transform:scale(.9)}
 .hm-qr canvas{animation:hmQrIn .45s cubic-bezier(.2,.9,.3,1.2) both;box-shadow:0 14px 30px -14px rgba(0,0,0,.55)}
-.hm-qr-k{font-size:12px;font-weight:800;letter-spacing:.14em;color:#E6BD5C;margin-bottom:10px}
+.hm-qr-k{font-size:13px;font-weight:800;letter-spacing:.04em;color:#E6BD5C;margin-bottom:10px}
 .hm-sheet{animation:hmRise .28s ease both}
 /* tap ripple */
 .hm-rip{position:absolute;border-radius:50%;transform:scale(0);background:rgba(255,255,255,.45);animation:hmRipple .55s ease-out forwards;pointer-events:none}
