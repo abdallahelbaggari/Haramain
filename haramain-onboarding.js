@@ -3,13 +3,11 @@
 (function () {
   'use strict';
   var STEPS = [
-    { img: 'p_plane', pos: '38% 50%', a: 'Welcome to', b: 'Haramain', t: 'Your companion for Hajj and Umrah: guidance, worship tools and a Pi wallet in one app.' },
-    { img: 'p_kaaba', pos: '50% 40%', a: 'Makkah,', b: 'step by step', t: 'Each ritual explained in order, with Tawaf and Sa\'i counters and prayer times for the Haram.' },
-    { img: 'p_madinah', pos: '50% 40%', a: 'Madinah,', b: 'with clear guidance', t: 'Visit the Prophet\'s Mosque ﷺ with duas, the Holy Quran and practical guidance.' },
-    { img: 'p_w_shop', pos: '50% 40%', still: 1, a: 'Haramain Wallet', b: 'pay in Pi', t: 'Pay shops and hotels around the Haram by scanning a QR code, with a receipt for every payment.' },
-    { img: 'p_w_family', pos: '50% 40%', still: 1, a: 'Send Pi', b: 'to your family', t: 'Send and receive Pi by @username in seconds. Every transfer is recorded on the Pi blockchain.' },
-    { img: 'p_w_group', pos: '50% 40%', still: 1, a: 'Share costs', b: 'with your group', t: 'Split transport, meals and accommodation, and see who has paid.' },
-    { img: 'p_night', pos: '30% 50%', still: 1, live: 1, a: 'Haramain Pi', b: 'live and verified', t: 'See the live Pi rate in your currency. Every Haramain receipt can be verified on the Pi blockchain.' }
+    { img: 'p_plane', pos: '38% 50%', a: 'Your Digital', b: 'Pilgrimage Companion', t: 'Hajj, Umrah, travel guidance and essential services in one connected platform.' },
+    { img: 'p_kaaba', pos: '50% 40%', a: 'Makkah & Madinah', b: 'with Confidence', t: 'Guidance for Makkah and Madinah: rituals, supplications and essential resources.' },
+    { img: 'p_w_shop', pos: '50% 40%', still: 1, a: 'Your Pi Wallet.', b: 'Seamlessly Integrated.', t: 'A dedicated digital wallet to send, receive, store and manage your Pi transactions.' },
+    { img: 'p_w_family', pos: '50% 40%', still: 1, a: 'Send. Receive.', b: 'Pay with Pi.', t: 'Enjoy convenient Pi transfers, QR payments and transaction tracking.' },
+    { img: 'p_night', pos: '50% 40%', still: 1, live: 1, a: 'Pilgrimage. Services.', b: 'Pi. All Connected.', t: 'Discover a connected digital experience for pilgrimage services and Pi-enabled payments.' }
   ];
   var DUR = 6500, root = 'onboarding/';
   // live Pi rate shown on the phone in the last scene (real data from /pi-price; nothing shown until it arrives)
@@ -46,7 +44,7 @@
     if (!landing || getComputedStyle(landing).display === 'none') return;
     var el = document.createElement('section'); el.id = 'hob'; el.setAttribute('aria-label', 'Welcome to Haramain');
     el.innerHTML =
-      '<div class="hob-media">' + STEPS.map(function (s, i) { return '<div class="hob-img' + (i === 0 ? ' on' : '') + '"><i style="background-image:url(' + root + s.img + '-bg.webp)"></i><img alt="" decoding="async" style="object-position:' + s.pos + '" ' + (i < 2 ? 'src' : 'data-src') + '="' + root + s.img + '.webp?v=6">' + (s.live ? PHONE : '') + '</div>'; }).join('') +
+      '<div class="hob-media">' + STEPS.map(function (s, i) { return '<div class="hob-img' + (i === 0 ? ' on' : '') + '"><i style="background-image:url(' + root + s.img + '-bg.webp?v=7)"></i><img alt="" decoding="async" style="object-position:' + s.pos + '" ' + (i < 2 ? 'src' : 'data-src') + '="' + root + s.img + '.webp?v=7">' + (s.live ? PHONE : '') + '</div>'; }).join('') +
         '<div class="hob-shade"></div></div>' +
       '<header class="hob-top"><div class="hob-brand"><img src="logo.svg" alt=""><b>Haramain</b></div>' +
         '<div class="hob-right"><span class="hob-count" id="hob-count" dir="ltr">1 / ' + STEPS.length + '</span><button type="button" class="hob-skip">Skip</button></div></header>' +

@@ -69,3 +69,6 @@ html.hob-on,html.hob-on body{overflow:hidden}
 .hob-txt p{color:#fff;opacity:.95;text-shadow:0 1px 10px rgba(0,0,0,.7)}
 .hob-shade{background:linear-gradient(180deg,rgba(3,22,15,.5) 0%,rgba(3,22,15,0) 15%,rgba(3,22,15,0) 44%,rgba(5,41,29,.62) 60%,rgba(5,41,29,.94) 76%,#05291D 100%)}
 .hob-img>img{image-rendering:auto;filter:saturate(1.05) contrast(1.03)}
+
+/* wallet slide 7: receipt on the left, live rate phone on the right */
+.hob-phone{left:71%;transform:translateX(-50%) rotate(4deg)}
