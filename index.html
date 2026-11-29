@@ -1092,6 +1092,7 @@ select.fi{cursor:pointer;}
 <link rel="stylesheet" href="haramain-onboarding.css?v=6">
 <link rel="stylesheet" href="haramain-polish.css?v=6">
 <link rel="stylesheet" href="haramain-landing.css?v=3">
+<link rel="stylesheet" href="haramain-layout.css?v=1">
 <link rel="stylesheet" href="haramain-fin.css?v=7">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="icon" type="image/svg+xml" href="logo.svg">
@@ -8030,13 +8031,17 @@ document.addEventListener('DOMContentLoaded',function(){
 <div class="modal-overlay" id="modal-about" onclick="if(event.target===this)closeModal('modal-about')">
   <div class="modal-box">
     <div class="modal-hdr">
-      <div class="modal-title">🕋 About Haramain</div>
+      <div class="modal-title">About Haramain</div>
       <button class="modal-close" onclick="closeModal('modal-about')">✕</button>
     </div>
     <div class="modal-body">
-      <div style="text-align:center;margin-bottom:.8rem"><div style="font-size:2.4rem">🕋</div><div style="font-size:1.3rem;font-weight:800;color:var(--grn);letter-spacing:.02em">Haramain</div><div style="font-size:13px;color:var(--t3)">haramain.pi · Hajj &amp; Umrah companion</div></div>
+      <div class="hl-about"><img src="logo.svg" alt=""><b>Haramain</b><small>haramain.pi · Hajj &amp; Umrah companion</small><small id="about-ver"></small></div>
       <p>Haramain helps pilgrims prepare for and perform Hajj and Umrah: prayer times for Makkah, step-by-step rituals, duas, Qibla, a checklist, health and emergency tools, and a place to ask questions.</p>
-      <p>Contact: <a href="mailto:support.haramain@gmail.com" style="color:var(--grn);font-weight:700">support.haramain@gmail.com</a></p>
+      <div class="hl-g" style="margin-top:12px">
+        <button type="button" class="hl-row" onclick="location.href='/terms-of-service'"><i>📋</i><span class="hl-lbl">Terms of Service</span><svg class="hl-chev" viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
+        <button type="button" class="hl-row" onclick="location.href='/privacy-policy'"><i>🔒</i><span class="hl-lbl">Privacy Policy</span><svg class="hl-chev" viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
+        <button type="button" class="hl-row" onclick="location.href='mailto:support.haramain@gmail.com'"><i>✉️</i><span class="hl-lbl">Contact us</span><svg class="hl-chev" viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
+      </div>
     </div>
   </div>
 </div>
@@ -8113,7 +8118,8 @@ function orderQurbani(){
 <script src="haramain-nav.js?v=5"></script>
 <script src="haramain-habit.js?v=3"></script>
 <script src="haramain-onboarding.js?v=13"></script>
-<script src="haramain-i18n.js?v=10"></script>
+<script src="haramain-layout.js?v=1"></script>
+<script src="haramain-i18n.js?v=11"></script>
 
 
 

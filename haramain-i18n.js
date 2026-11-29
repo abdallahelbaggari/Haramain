@@ -3,7 +3,7 @@
    wording of their sources. */
 (function () {
   'use strict';
-  var OK = { ar: 1, ha: 1, ur: 1, id: 1, tr: 1 }, V = 'dc4b998bc4';
+  var OK = { ar: 1, ha: 1, ur: 1, id: 1, tr: 1 }, V = '2edf6df89a';
   var DICT = {}, D = null, lang = 'en', want = 'en';
   try { want = localStorage.getItem('hm_v1_lang') || 'en'; } catch (e) {}
   var orig = new WeakMap(), last = new WeakMap(), aorig = new WeakMap();
